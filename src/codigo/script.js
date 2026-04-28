@@ -1,0 +1,2 @@
+oie
+const nome = "Ana"
